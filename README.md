@@ -2,7 +2,7 @@
 
 The frame was originally a Creality CR10sPro V2.
 The mainboard is replaced with a [BTT Octopus V1.1](https://global.bttwiki.com/Octopus.html). All wiring is custom. Octopus pinout:
-![image info](assets/pinout.jpg)
+![image info](images/pinout.jpg)
 
 [Custom designed files](3dmodels/)
 
